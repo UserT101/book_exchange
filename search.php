@@ -1,6 +1,7 @@
 <?php
 session_start();
 $servername = "localhost";
+#has to be completed with specific dates
 $username = "";
 $password = "";
 $dbname = "books";
